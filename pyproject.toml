@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spec-rebuild-framework"
+version = "0.1.0"
+description = "Full application rebuild from specification documents with phased execution and gate validation"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nick Krzemienski"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+spec-rebuild = "spec_rebuild_framework.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
